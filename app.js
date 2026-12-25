@@ -4,7 +4,7 @@
 
 /* js/data.js */
 const VERSION = 1;
-const RELEASE = '0.1.1';
+const RELEASE = '0.1.2';
 const RESOURCES = ['gold','food','wood','stone','herbs'];
 const RESOURCE_LABELS = {gold:'Monedas',food:'Comida',wood:'Madera',stone:'Piedra',herbs:'Hierbas'};
 const RESOURCE_SYMBOLS = {gold:'◈',food:'◆',wood:'♠',stone:'⬟',herbs:'✿'};

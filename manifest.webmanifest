@@ -5,7 +5,7 @@
   "start_url":"./index.html",
   "scope":"./",
   "display":"standalone",
-  "background_color":"#111f23",
-  "theme_color":"#182a2c",
+  "background_color":"#e8e0cc",
+  "theme_color":"#f4edda",
   "icons":[{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
 }

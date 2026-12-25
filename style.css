@@ -52,3 +52,80 @@ button.unlock-go{background:transparent;color:#f3d79e;border:1px solid #b9a77188
 @media(max-width:760px){.hero-top{padding:17px 16px 13px}.hero-top h2{font-size:22px}.hero-top p{font-size:11px}.world-level strong{font-size:16px}.world-art{height:190px}.scene-tap{padding:10px 11px 15px;gap:7px}.tap-hint{width:100%;margin:0;text-align:center;font-size:9px}.tapbtn{flex:1}.next-unlock{padding:11px;gap:10px}.next-icon{width:43px;height:51px;font-size:24px}.next-body b{font-size:16px}.next-requirements{font-size:10px}.economy-panel{padding:14px}.economy-title h2{font-size:17px}.economy-number{font-size:29px}.economy-delta{font-size:11px}.real-chart{height:80px}}
 @media(max-width:380px){.world-level small{display:none}.scene-bottom{font-size:8px}.scene-bottom span+span{display:none}button.tapbtn{font-size:11px;padding:10px 6px}.next-icon{display:none}.next-requirements{gap:4px}.economy-foot span+span{display:none}}
 @media(prefers-reduced-motion:reduce){.moving-cloud,.little-person,.flame,.reward-fly,.confetti-layer i,.level-banner{animation:none!important}}
+
+/* 0.1.2 — libro de viaje, con una escena y herramientas al alcance. */
+:root{color-scheme:light;--bg:#e8e0cc;--bg2:#e8e0cc;--panel:#f5eedb;--panel2:#eee4cf;--panel3:#d8c8ac;--stroke:#baaa8e;--muted:#655a49;--text:#302a23;--gold:#795125;--gold2:#80582e;--green:#365c3a;--red:#9a4332;--shadow:0 6px 18px #352b1e24}
+html,body{background:#e8e0cc;color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+body{background-image:repeating-linear-gradient(0deg,#81644304 0 1px,transparent 1px 4px)}
+.sidebar{background:#302a24;border:0;color:#eee4cf;padding:27px 19px}
+.brand{border-color:#73614b;padding-bottom:23px}.brand-mark{border:none;border-radius:0;background:none;color:#cbb38a;font-size:41px}
+.brand h1{font-size:16px;letter-spacing:0;color:#eee4cf}.brand small{letter-spacing:0;color:#c9bda4;font-size:12px}
+.navlist{gap:0}.navbtn{border:0;border-radius:0;color:#d9cdb4;font-weight:600;min-height:48px;border-bottom:1px solid #5f5040}
+.navbtn:hover{background:#493d31}.navbtn.active{color:#302a24;background:#e8e0cc;border:none;box-shadow:inset 4px 0 #a57e49}
+.sidebar-bottom{color:#cec0a7}.sidebar-bottom strong{color:#e0cba2}
+.topbar{background:#f4edda;border-bottom:2px solid #aa9879;backdrop-filter:none;min-height:70px}
+.eyebrow{letter-spacing:0;text-transform:none;font:600 12px/1.3 Georgia,serif;color:#77572f}
+.top-title .eyebrow{font-size:12px!important}.top-sub{color:var(--muted)}
+.stage-badge{border:none;border-radius:0;color:#593b1c;background:#e5d5b7;border-left:3px solid #9a794d}
+.statbar{gap:0}.stat-pill{border:0;border-left:1px solid #c6b79a;border-radius:0;background:none;min-width:89px;padding:4px 13px}
+.stat-pill .stat-name{font-size:11px;color:#61523e}.stat-pill .stat-number{font:700 23px/1.18 Georgia,serif;color:#302a23;letter-spacing:0}
+.stat-pill.gold .stat-number{color:#795125}
+.content{padding-top:17px}.panel,.economy-panel{background:none;border:0;border-radius:0;box-shadow:none;padding:16px 0;border-top:1px solid #aa9879}
+.panel h2,.section-title,.panel h3,.dashboard-header h2{color:#352b23;letter-spacing:0}
+.panel h2,.section-title{font-size:20px}.dashboard-header h2{font-size:28px}.dashboard-header p{line-height:1.5}
+.pill,.pill.gray,.pill.green{border:none;background:none;border-radius:0;color:#6c5433;padding:1px 0;font-weight:600}
+button.primary,button.secondary,button.ghost,button.outline,button.tapbtn,button.unlock-go{border-radius:3px;box-shadow:none;min-height:42px;font-weight:650}
+button.primary,button.tapbtn{background:#4d3929;color:#fff3d8;border:1px solid #4d3929}
+button.primary:hover:not(:disabled),button.tapbtn:hover:not(:disabled){background:#624c37;filter:none}
+button.secondary{background:#e0d0b2;border:1px solid #9e896a;color:#372e22}
+button.secondary:hover:not(:disabled){background:#d6c3a1}
+button.outline,button.unlock-go{background:transparent;border:1px solid #8f7855;color:#503a25}
+button.outline:hover:not(:disabled){background:#dccaae}
+button.ghost{border:1px solid #a9987d;color:#574634;background:transparent}
+button.ghost:hover:not(:disabled){background:#dacbad}
+button.smallbtn{min-height:37px}
+button:focus-visible,input:focus-visible{outline:3px solid #8b5c30;outline-offset:2px}
+.hero.game-world{background:none;border:0;border-radius:0;box-shadow:none;display:flex;flex-direction:column}
+.hero-top{padding:0 0 12px}.hero-top h2{color:#352b23;text-shadow:none;font-size:clamp(24px,3.2vw,40px);font-weight:600;line-height:1.02;margin:6px 0}
+.hero-top p{color:#625640;text-shadow:none;font-size:13px}.hero-top .pill{font:italic 13px Georgia,serif;text-transform:none}
+.world-level{gap:2px}.world-level>span{color:#795125;font-size:12px;letter-spacing:0;font-weight:600}.world-level strong{color:#352b23;font:600 21px Georgia,serif}.world-level small{color:#625640;font:12px system-ui}
+.world-frame{margin:0;border-radius:2px;border:2px solid #9b876a;box-shadow:none;background:#739299}
+.world-art{height:clamp(130px,20vw,230px);filter:saturate(.75)}
+.scene-bottom{font-size:11px;letter-spacing:0;padding:12px 9px 5px}
+.scene-tap{padding:8px 0 4px;justify-content:flex-end;gap:8px}
+.tap-hint{font:italic 13px Georgia,serif;color:#655a49;letter-spacing:0}
+button.tapbtn{padding:9px 14px;font-size:14px;min-height:44px;box-shadow:0 2px 0 #2c2119}
+button.tapbtn:active:not(:disabled){transform:translateY(2px);box-shadow:none}
+.next-unlock{padding:10px 0;background:none;border:0;border-top:1px solid #b9a88b;border-bottom:1px solid #b9a88b;box-shadow:none;border-radius:0;margin:10px 0 18px}
+.next-icon{background:none;box-shadow:none;border-radius:0;font-size:32px;width:46px}
+.next-body .eyebrow{font:italic 12px Georgia,serif;letter-spacing:0;color:#6d5941}
+.next-body b{color:#443224;font-size:21px;margin:2px 0 3px}
+.next-requirements{color:#4c3c30;font-size:12px}.next-requirements span{background:none;padding:0 7px 0 0;border-radius:0}.next-requirements span.ready{color:#365c3a}
+.next-track,.progress-track{height:8px;background:#ccbea4;border:0;border-radius:0}.next-track span,.progress-fill,.progress-fill.goldfill,.progress-fill.redfill{background:#89653b;box-shadow:none;border-radius:0}
+.progress-fill{background:#66815b}.progress-fill.redfill{background:#a45b3b}.next-unlock.complete,.next-unlock.complete small{color:#503a25}
+.economy-panel{margin:0 0 4px;padding:12px 0 2px;border-top:0;border-bottom:1px solid #b9a88b}
+.economy-title .eyebrow{letter-spacing:0;color:#6f5b42;font-size:11px}.economy-title h2{color:#372d24;font-size:20px;margin:3px 0 6px}
+.economy-pulse{border:0;border-radius:0;color:#365c3a;padding:0;font-size:10px;letter-spacing:0}
+.economy-number{font:700 35px Georgia,serif;color:#795125;letter-spacing:0}
+.economy-caption,.economy-delta small,.chart-empty,.economy-foot{color:#655a49}.economy-delta{color:#365c3a}.economy-foot{border-color:#baa98a}
+.real-chart,.chart-empty{height:65px}
+.action-list,.item-list{gap:0}.action-row,.item-row,.market-item,.contract,.shop-card,.achievement,.chron-stat{background:none;border:0;border-bottom:1px solid #baaa8e;border-radius:0;box-shadow:none}
+.action-row,.item-row{padding:11px 0}.action-row:hover{background:#d8c8ad55;transform:none}
+.action-emoji{border:0;border-radius:0;background:none;flex-basis:40px}.action-info .reward{color:#365c3a}
+.item-desc{color:#655a49;font-size:12px}.market-grid,.shop-grid,.achievement-grid{gap:10px 22px}.market-item,.contract,.shop-card{padding:10px 0}
+.shop-card{min-height:182px}.shop-card.owned{background:#d3d6b552;border-color:#8a9d72}.shop-card h3,.market-item h3{color:#352b23}
+.price,.market-price,.contract-footer .reward{color:#795125}.costtag{border:0;border-radius:0;background:#dfd2b7;color:#453627}.costtag.not-enough{color:#8f3a29}
+.contract-footer{flex-wrap:wrap}.contract-footer button,.market-actions button{min-width:0;overflow-wrap:anywhere}
+.locked-banner,.notice,.info{background:#dfd2b7;border:0;border-left:3px solid #a88b5c;color:#4c3c2a;border-radius:0}
+.quote,.timeline-text,.timeline-text.story,.timeline-text.event{color:#564a39}.timeline-time{color:#73644c}.timeline-item,.quest-item{border-color:#c4b69b}.quest-item .mark,.quest-reward,.timeline-text.milestone{color:#795125}.quest-item.done .mark{color:#365c3a}
+.event-banner{border:0;border-left:4px solid #9b794b;border-radius:0;background:#ddcaa7}.event-banner strong,.event-banner p{color:#453326}
+.chron-stat{padding:10px 0}.chron-stat b{color:#795125;font:700 23px Georgia,serif}.chron-stat span{color:#655a49}
+.achievement{opacity:.82}.achievement.earned{opacity:1;background:#d8d8b75c;border-color:#8e9b72}
+.inputrow input{background:#f7f0de;border:1px solid #98866b;color:#302a23;border-radius:2px}
+.footer-note{color:#655a49}.modal-veil{background:#30251dbd}.modal-card{border:2px solid #aa9879;border-radius:3px;background:#f4edda;color:#302a23;box-shadow:0 12px 40px #24190c70}
+.modal-card h2{color:#4a3827;font-size:25px}.modal-card p{color:#514332}.choice-btn{background:#e4d5b9;border:1px solid #a59173;border-radius:2px;color:#302a23}.choice-btn strong,.choice-btn small{color:#503a25}
+.toast{background:#453729;color:#fff1d6;border:0;border-radius:2px}.toast.error{background:#783e32}.toast.info{background:#4c4b40}
+.mobile-nav{background:#302a24;border-top:2px solid #947850;backdrop-filter:none;box-shadow:none}
+.mobile-nav .navbtn{color:#e1d3b8;border:0;border-radius:0;font-weight:600}.mobile-nav .navbtn.active{background:#eee2c9;color:#372c21;box-shadow:inset 0 3px #ad8858}
+@media(max-width:760px){.topbar{padding:7px 10px 6px}.top-title{margin-bottom:2px}.stat-pill{min-width:0;padding:3px 8px}.stat-pill .stat-number{font-size:19px}.stat-pill:first-child{border-left:0}.content{padding:10px 12px 26px}.hero-top{padding:0 0 7px}.hero-top h2{font-size:25px}.hero-top p{font-size:11px}.world-level strong{font-size:18px}.world-art{height:clamp(115px,34vw,165px)}.scene-tap{padding:7px 0;gap:5px}.tap-hint{display:none}.scene-tap button{flex:1;min-width:0;font-size:12px;padding:7px 4px}.next-unlock{margin:5px 0 11px}.next-body b{font-size:18px}.next-icon{width:36px}.panel{padding:13px 0}.mobile-nav{padding:4px 4px calc(4px + env(safe-area-inset-bottom))}.mobile-nav .navbtn{min-height:46px;padding:5px 1px}.market-grid,.shop-grid{gap:7px 14px}.contract,.contract-footer,.market-item,.market-actions{min-width:0;max-width:100%}.market-actions button{flex:1 1 42%}.item-row,.action-row{min-width:0;gap:8px}}
+@media(max-width:410px){.hero-top h2{font-size:23px}.world-level small{display:none}.next-icon{display:none}.shop-card{min-width:0}.contract-cost{gap:4px}.market-actions button{flex:1 1 42%}.worker-controls{flex-wrap:wrap}.row.wrap{min-width:0}.economy-foot{overflow-wrap:anywhere}}
